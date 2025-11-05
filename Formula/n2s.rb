@@ -45,6 +45,6 @@ class N2s < Formula
   end
 
   test do
-    system "#{bin}/n2s", "--version"
+    system "#{bin}/n2s", "version"
   end
 end
