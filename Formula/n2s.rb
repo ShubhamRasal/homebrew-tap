@@ -5,21 +5,21 @@
 class N2s < Formula
   desc "Terminal UI for NATS - Stream and Consumer Management"
   homepage "https://github.com/shubhamrasal/n2s"
-  version "1.0.1"
+  version "1.0.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/shubhamrasal/n2s/releases/download/v1.0.1/n2s_1.0.1_macOS_amd64.tar.gz"
-      sha256 "9b2069cfbd06109a231f942df11fdc4f918d595e3f300ad49e86d3784ba008e1"
+      url "https://github.com/shubhamrasal/n2s/releases/download/v1.0.0/n2s_1.0.0_macOS_amd64.tar.gz"
+      sha256 "24ef67b8e6e56f66ac620605dc9341674e4c7ab3998a2421639f12f42037fa25"
 
       def install
         bin.install "n2s"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/shubhamrasal/n2s/releases/download/v1.0.1/n2s_1.0.1_macOS_arm64.tar.gz"
-      sha256 "046d99e7f631de4dabb4d43389c4c7c58b4269a12d941733dd59beedf43619b4"
+      url "https://github.com/shubhamrasal/n2s/releases/download/v1.0.0/n2s_1.0.0_macOS_arm64.tar.gz"
+      sha256 "38e4671c008a7c24ef67abe496fe077b8b1abe4264b88a15ac073678c9114b3b"
 
       def install
         bin.install "n2s"
@@ -29,15 +29,15 @@ class N2s < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shubhamrasal/n2s/releases/download/v1.0.1/n2s_1.0.1_linux_amd64.tar.gz"
-      sha256 "40c518a52a4437abd4ab138ac1bfade7727f2408d087b3d86a4c699e300c360c"
+      url "https://github.com/shubhamrasal/n2s/releases/download/v1.0.0/n2s_1.0.0_linux_amd64.tar.gz"
+      sha256 "f49de5ea23dc88e0c5b14da75261ff68f76ab49357750bd90477d8a2cc7818b0"
       def install
         bin.install "n2s"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shubhamrasal/n2s/releases/download/v1.0.1/n2s_1.0.1_linux_arm64.tar.gz"
-      sha256 "1015d7d9654d1c7f7942e2e07b73c3bfb49a1351d57df050df6d2b5c6f9c4d63"
+      url "https://github.com/shubhamrasal/n2s/releases/download/v1.0.0/n2s_1.0.0_linux_arm64.tar.gz"
+      sha256 "a3f8be169e86984e8868dc85852dd02b118618befc7db83d47e96a8e2a9df073"
       def install
         bin.install "n2s"
       end
